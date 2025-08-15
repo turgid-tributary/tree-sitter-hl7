@@ -1,0 +1,38 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "hl7",
+      "camelcase": "hl7",
+      "title": "HL7",
+      "scope": "source.hl7",
+      "file-types": [
+        "hl7"
+      ],
+      "injection-regex": "^hl7$",
+      "class-name": "TreeSitterHl7"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Parser for HL7 2.5.1",
+    "authors": [
+      {
+        "name": "Joe MacInnes"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/turgid-tributary/tree-sitter-hl7"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
